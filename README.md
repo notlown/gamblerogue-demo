@@ -12,7 +12,7 @@ This repository only holds the playable demo, not the source code.
 
 1. Double-click the ZIP, then double-click Gamblerogue.
 2. macOS blocks it the first time, because the demo is not registered with Apple. Open System Settings, Privacy & Security, scroll down and click "Open Anyway".
-3. Quit with Cmd + Q. There is no pause menu yet.
+3. Press Esc for the pause menu, settings and quit.
 
 ## Structure
 
